@@ -1,4 +1,11 @@
 # MLS Smart Scout
+![Python: 3.11](https://img.shields.io/badge/Python-3.11-3776AB)
+![Jupyter: Notebooks](https://img.shields.io/badge/Jupyter-Notebooks-F37626)
+![scikit-learn: Similarity](https://img.shields.io/badge/scikit--learn-Similarity-0F6CBD)
+![Power BI: Dashboard](https://img.shields.io/badge/Power%20BI-Dashboard-D9B600)
+![Case Study: Austin FC](https://img.shields.io/badge/Case%20Study-Austin%20FC-00B140)
+[![License: MIT](https://img.shields.io/badge/License-MIT-44AA00)](LICENSE)
+![Status: Completed](https://img.shields.io/badge/Status-Completed-44AA00)
 
 A recruitment tool that ranks MLS players by how well they fit a club's needs, playing style, coach and budget. It uses public data only.
 
