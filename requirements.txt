@@ -1,0 +1,11 @@
+ipykernel
+itscalledsoccer==2.4.1
+pandas
+numpy
+polars
+lxml
+unidecode
+rapidfuzz
+scikit-learn
+matplotlib
+adjustText

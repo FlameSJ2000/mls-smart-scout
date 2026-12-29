@@ -1,0 +1,20 @@
+# Data belongs to its sources
+data/
+*.pbix
+
+# Working documents
+documentation/*
+!documentation/reports/
+documentation/reports/*
+!documentation/reports/Austin_FC_Report.pdf
+
+# Python and Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.env
+
+# Editor and system files
+.vscode/
+Thumbs.db
+desktop.ini
+~$*
