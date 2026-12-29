@@ -4,6 +4,7 @@ pandas
 numpy
 polars
 lxml
+requests
 unidecode
 rapidfuzz
 scikit-learn

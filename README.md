@@ -59,7 +59,7 @@ The weights are project choices, not an industry standard. Each score was tested
 | [Austin FC Roster Profile](https://www.austinfc.com/club/roster-profile) | Open roster slots | December 26, 2026 |
 | MLSsoccer.com eligible player lists | Free agents, waivers, Re-Entry | December 21, 2026 |
 
-The data files belong to their sources and are not included here. The Power BI file is left out too, because it contains the same data. `01_fetch.ipynb` collects the statistics, pay, Austin FC roster and available players. The 30-club roster files (`club_rosters.csv`, `club_slots.csv`) and `candidate_status.csv` were prepared separately from the MLS PDF, so a full rerun needs those files too.
+The data files belong to their sources and are not included here. The Power BI file is left out too, because it contains the same data. `01_fetch` collects the statistics, pay, Austin FC roster and available players from live pages, so a later run will return newer data. `08_powerbi_export` also needs two roster files (`club_rosters.csv` and `club_slots.csv`) that were prepared separately from the MLS PDF.
 
 ## Run it
 
