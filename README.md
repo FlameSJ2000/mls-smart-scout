@@ -101,6 +101,10 @@ Run the notebooks in order, from the `notebooks` folder.
 
 Python (pandas, scikit-learn, RapidFuzz, itscalledsoccer), Jupyter, Power BI (DAX, Power Query).
 
+## License
+
+The code is available under the [MIT License](LICENSE). The data belongs to its sources and is not covered by this license.
+
 ## Author
 
 Siripaiboon Janpetch · [LinkedIn](https://www.linkedin.com/in/siripaiboon-janpetch) · [GitHub](https://github.com/FlameSJ2000)
